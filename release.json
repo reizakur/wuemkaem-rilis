@@ -1,0 +1,20 @@
+{
+  "windows": {
+    "latest_version": "1.0.2",
+    "latest_build": 7,
+    "min_build": 1,
+    "download_url": "https://github.com/reizakur/wuemkaem-rilis/raw/main/windows/setup-1.0.2.exe",
+    "download_url_fallback": "",
+    "sha256": "141299d60260c82dfd13ee6219437a13ea928d56c6bdd0407a9e7d881bf83597",
+    "changelog": "Promo Special Discount aman dari data kosong server; pembaruan aplikasi dicek langsung dari GitHub"
+  },
+  "android": {
+    "latest_version": "1.0.1",
+    "latest_build": 6,
+    "min_build": 1,
+    "download_url": "",
+    "download_url_fallback": "",
+    "sha256": "",
+    "changelog": "Belum ada rilis baru."
+  }
+}

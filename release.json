@@ -1,12 +1,12 @@
 {
   "windows": {
-    "latest_version": "1.0.2",
-    "latest_build": 7,
+    "latest_version": "1.0.3",
+    "latest_build": 8,
     "min_build": 1,
-    "download_url": "https://github.com/reizakur/wuemkaem-rilis/raw/main/windows/setup-1.0.2.exe",
+    "download_url": "https://github.com/reizakur/wuemkaem-rilis/raw/main/windows/setup-1.0.3.exe",
     "download_url_fallback": "",
-    "sha256": "141299d60260c82dfd13ee6219437a13ea928d56c6bdd0407a9e7d881bf83597",
-    "changelog": "Promo Special Discount aman dari data kosong server; pembaruan aplikasi dicek langsung dari GitHub"
+    "sha256": "ab1fad0cad39e23692694140327bd10f50cfeb5b6d53e2467e02d99378365f9b",
+    "changelog": "Perbaikan order treatment: terapis tiap baris tidak hilang saat promo diskon aktif (2 treatment sama dengan terapis berbeda)"
   },
   "android": {
     "latest_version": "1.0.1",
